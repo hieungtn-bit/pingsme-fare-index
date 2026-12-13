@@ -1,0 +1,101 @@
+route,origin,destination,region,cheapest_price_vnd,cheapest_airline,price_gap_percent,departure_date,last_updated,source_url
+LHR-BCN,LHR,BCN,EUROPE_MIDEAST,1504656,Vueling,48.18,2026-12-25,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lhr-bcn
+SGN-KIX,SGN,KIX,VIETNAM_OUTBOUND,3656286,Shandong Airlines,43.76,2026-12-21,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-kix
+MAD-LHR,MAD,LHR,EUROPE_MIDEAST,1209077,Iberia,42.3,2026-12-15,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/mad-lhr
+DXB-DEL,DXB,DEL,EUROPE_MIDEAST,4280931,Air India Express,40.71,2026-12-29,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/dxb-del
+LAX-SYD,LAX,SYD,AMERICAS,13227356,United Airlines,38.65,2026-12-27,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lax-syd
+HAN-TPE,HAN,TPE,VIETNAM_OUTBOUND,2249631,Vietjet Air,37.82,2026-12-17,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-tpe
+SFO-NRT,SFO,NRT,AMERICAS,10552301,F9,35.95,2026-12-30,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sfo-nrt
+SGN-UIH,SGN,UIH,VIETNAM_DOMESTIC,1159382,Vietjet Air,35.73,2026-12-10,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-uih
+HAN-HUI,HAN,HUI,VIETNAM_DOMESTIC,704509,Vietjet Air,35.1,2026-12-14,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-hui
+SGN-TPE,SGN,TPE,VIETNAM_OUTBOUND,2208948,Vietjet Air,34.81,2026-12-18,2026-12-13T14:18:14.287Z,https://pingsme.com/en/flights/sgn-tpe
+LHR-AMS,LHR,AMS,EUROPE_MIDEAST,1676659,KLM,34.64,2026-12-29,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lhr-ams
+IST-CDG,IST,CDG,EUROPE_MIDEAST,1961174,VF,34.41,2026-12-14,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/ist-cdg
+SGN-MEL,SGN,MEL,VIETNAM_OUTBOUND,4376878,Jetstar,31.69,2026-12-25,2026-12-13T14:18:14.519Z,https://pingsme.com/en/flights/sgn-mel
+SGN-HKG,SGN,HKG,VIETNAM_OUTBOUND,1898801,Vietjet Air,30.51,2026-12-23,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-hkg
+PQC-HAN,PQC,HAN,VIETNAM_DOMESTIC,835820,Vietjet Air,29.15,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/pqc-han
+BKK-SIN,BKK,SIN,ASIA_PACIFIC,1619229,Scoot,27.97,2026-12-23,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/bkk-sin
+JFK-BCN,JFK,BCN,AMERICAS,6616690,American Airlines,27.83,2026-12-10,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/jfk-bcn
+SYD-SIN,SYD,SIN,ASIA_PACIFIC,9937754,China Eastern,25.46,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/syd-sin
+LHR-NRT,LHR,NRT,CROSS_CONTINENTAL,14224528,Vueling,24.8,2026-12-12,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lhr-nrt
+MUC-BCN,MUC,BCN,EUROPE_MIDEAST,2018481,Vueling,24.77,2026-12-15,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/muc-bcn
+DAD-HAN,DAD,HAN,VIETNAM_DOMESTIC,663351,Vietjet Air,23.76,2026-12-21,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/dad-han
+LHR-CDG,LHR,CDG,EUROPE_MIDEAST,2683843,Air France,23.64,2026-12-26,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lhr-cdg
+DOH-DEL,DOH,DEL,EUROPE_MIDEAST,6334808,Oman Air,22.82,2026-12-27,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/doh-del
+SGN-CXR,SGN,CXR,VIETNAM_DOMESTIC,692631,Vietjet Air,22.54,2026-12-16,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-cxr
+CXR-SGN,CXR,SGN,VIETNAM_DOMESTIC,663345,Vietjet Air,21.9,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/cxr-sgn
+SGN-HUI,SGN,HUI,VIETNAM_DOMESTIC,1157588,Vietjet Air,21.38,2026-12-20,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-hui
+HAN-KIX,HAN,KIX,VIETNAM_OUTBOUND,4118128,Shandong Airlines,20.72,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-kix
+SGN-DAD,SGN,DAD,VIETNAM_DOMESTIC,712010,Vietjet Air,20.41,2026-12-28,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-dad
+JFK-NRT,JFK,NRT,AMERICAS,13147035,American Airlines,19.87,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/jfk-nrt
+MIA-LHR,MIA,LHR,AMERICAS,8793350,American Airlines,19.8,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/mia-lhr
+ICN-LHR,ICN,LHR,CROSS_CONTINENTAL,6330427,China Southern,19.71,2026-12-21,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/icn-lhr
+LHR-IST,LHR,IST,EUROPE_MIDEAST,3722297,EW,19.6,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lhr-ist
+IST-LHR,IST,LHR,EUROPE_MIDEAST,2440644,British Airways,19.26,2026-12-22,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/ist-lhr
+SGN-SIN,SGN,SIN,VIETNAM_OUTBOUND,1948282,Vietjet Air,19.04,2026-12-25,2026-12-13T14:18:13.952Z,https://pingsme.com/en/flights/sgn-sin
+HAN-BKK,HAN,BKK,VIETNAM_OUTBOUND,1986341,Vietravel Airlines,18.52,2026-12-22,2026-12-13T14:18:13.274Z,https://pingsme.com/en/flights/han-bkk
+TPE-ICN,TPE,ICN,ASIA_PACIFIC,2061317,Tigerair Taiwan,17.96,2026-12-15,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/tpe-icn
+HAN-BMV,HAN,BMV,VIETNAM_DOMESTIC,1330754,Vietjet Air,17.74,2026-12-14,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-bmv
+HKG-BKK,HKG,BKK,ASIA_PACIFIC,2793461,HK Express,17.7,2026-12-15,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/hkg-bkk
+DAD-SGN,DAD,SGN,VIETNAM_DOMESTIC,1124868,Vietjet Air,17.34,2026-12-15,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/dad-sgn
+SIN-ICN,SIN,ICN,ASIA_PACIFIC,4306659,Scoot,16.98,2026-12-30,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sin-icn
+HAN-PQC,HAN,PQC,VIETNAM_DOMESTIC,826813,Vietjet Air,16.31,2026-12-16,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-pqc
+HPH-SGN,HPH,SGN,VIETNAM_DOMESTIC,1249456,9G,15.47,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/hph-sgn
+LHR-FCO,LHR,FCO,EUROPE_MIDEAST,2410294,AZ,15.22,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lhr-fco
+LHR-BKK,LHR,BKK,CROSS_CONTINENTAL,12388992,Vueling,15.06,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lhr-bkk
+DOH-LHR,DOH,LHR,EUROPE_MIDEAST,5922295,Etihad Airways,14.96,2026-12-26,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/doh-lhr
+HAN-SGN,HAN,SGN,VIETNAM_DOMESTIC,1407211,Vietjet Air,14.96,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-sgn
+JFK-CDG,JFK,CDG,AMERICAS,7467829,American Airlines,14.76,2026-12-12,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/jfk-cdg
+SGN-HAN,SGN,HAN,VIETNAM_DOMESTIC,1353631,Vietjet Air,14.56,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-han
+HAN-SIN,HAN,SIN,VIETNAM_OUTBOUND,2917563,Vietnam Airlines,14.04,2026-12-15,2026-12-13T14:18:14.057Z,https://pingsme.com/en/flights/han-sin
+DEL-BKK,DEL,BKK,ASIA_PACIFIC,3736245,XJ,13.96,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/del-bkk
+SFO-ICN,SFO,ICN,AMERICAS,8105295,YP,13.66,2026-12-30,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sfo-icn
+HAN-DAD,HAN,DAD,VIETNAM_DOMESTIC,1037095,9G,13.48,2026-12-17,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-dad
+SGN-HND,SGN,HND,VIETNAM_OUTBOUND,4127930,Vietjet Air,13.38,2026-12-15,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-hnd
+SGN-ICN,SGN,ICN,VIETNAM_OUTBOUND,2466507,Jin Air,13.37,2026-12-29,2026-12-13T14:18:13.396Z,https://pingsme.com/en/flights/sgn-icn
+DXB-BKK,DXB,BKK,EUROPE_MIDEAST,6669642,Air India,13.17,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/dxb-bkk
+SGN-HPH,SGN,HPH,VIETNAM_DOMESTIC,1356788,Vietravel Airlines,12.83,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-hph
+DXB-LHR,DXB,LHR,EUROPE_MIDEAST,6796461,RJ,12.43,2026-12-25,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/dxb-lhr
+BOM-BKK,BOM,BKK,ASIA_PACIFIC,3527622,VZ,12.19,2026-12-14,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/bom-bkk
+MNL-ICN,MNL,ICN,ASIA_PACIFIC,3844308,Jeju Air,12.17,2026-12-11,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/mnl-icn
+TPE-KIX,TPE,KIX,ASIA_PACIFIC,2609040,GK,11.7,2026-12-22,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/tpe-kix
+LAX-ICN,LAX,ICN,AMERICAS,10603105,Alaska Airlines,11.41,2026-12-30,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lax-icn
+DEL-SIN,DEL,SIN,ASIA_PACIFIC,4010430,Air India,10.44,2026-12-15,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/del-sin
+HAN-CXR,HAN,CXR,VIETNAM_DOMESTIC,750179,Vietravel Airlines,10.04,2026-12-16,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-cxr
+CDG-FCO,CDG,FCO,EUROPE_MIDEAST,2696928,easyJet,9.25,2026-12-14,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/cdg-fco
+HAN-VCA,HAN,VCA,VIETNAM_DOMESTIC,1748019,Vietjet Air,8.95,2026-12-20,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-vca
+KUL-ICN,KUL,ICN,ASIA_PACIFIC,3802281,OD,8.89,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/kul-icn
+SIN-KUL,SIN,KUL,ASIA_PACIFIC,1668972,AirAsia,8.65,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sin-kul
+FRA-LHR,FRA,LHR,EUROPE_MIDEAST,2799733,British Airways,8.59,2026-12-17,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/fra-lhr
+LHR-SIN,LHR,SIN,CROSS_CONTINENTAL,14003254,LO,8.26,2026-12-30,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lhr-sin
+SGN-PQC,SGN,PQC,VIETNAM_DOMESTIC,665889,Vietravel Airlines,7.98,2026-12-14,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-pqc
+CDG-BCN,CDG,BCN,EUROPE_MIDEAST,1844821,EC,7.49,2026-12-14,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/cdg-bcn
+DXB-BOM,DXB,BOM,EUROPE_MIDEAST,4447308,Air India Express,7.49,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/dxb-bom
+SGN-BKK,SGN,BKK,VIETNAM_OUTBOUND,2006773,Thai AirAsia,7.41,2026-12-21,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-bkk
+SGN-SYD,SGN,SYD,VIETNAM_OUTBOUND,4426522,Vietjet Air,6.99,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-syd
+SYD-NRT,SYD,NRT,ASIA_PACIFIC,13371220,Jetstar,5.67,2026-12-24,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/syd-nrt
+BKK-NRT,BKK,NRT,ASIA_PACIFIC,4217842,HO,5.53,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/bkk-nrt
+HAN-ICN,HAN,ICN,VIETNAM_OUTBOUND,2859654,Jeju Air,5.38,2026-12-25,2026-12-13T14:18:15.611Z,https://pingsme.com/en/flights/han-icn
+MNL-SIN,MNL,SIN,ASIA_PACIFIC,1937196,Cebu Pacific,5.28,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/mnl-sin
+AMS-BCN,AMS,BCN,EUROPE_MIDEAST,2772451,Vueling,4.69,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/ams-bcn
+HAN-DEL,HAN,DEL,VIETNAM_OUTBOUND,4925793,Vietnam Airlines,4.57,2026-12-31,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-del
+SGN-NRT,SGN,NRT,VIETNAM_OUTBOUND,4560250,Air China,4.48,2026-12-13,2026-12-13T14:18:15.522Z,https://pingsme.com/en/flights/sgn-nrt
+FRA-NRT,FRA,NRT,CROSS_CONTINENTAL,12855722,Ryanair,4.34,2026-12-10,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/fra-nrt
+JFK-LHR,JFK,LHR,AMERICAS,7630967,EI,4.29,2026-12-10,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/jfk-lhr
+FRA-BCN,FRA,BCN,EUROPE_MIDEAST,2205507,Ryanair,3.85,2026-12-20,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/fra-bcn
+CDG-BKK,CDG,BKK,CROSS_CONTINENTAL,11862930,easyJet,3.82,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/cdg-bkk
+MNL-NRT,MNL,NRT,ASIA_PACIFIC,4944670,HK Express,3.58,2026-12-17,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/mnl-nrt
+HKG-ICN,HKG,ICN,ASIA_PACIFIC,2861242,T'way Air,3.23,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/hkg-icn
+KUL-NRT,KUL,NRT,ASIA_PACIFIC,5552536,AirAsia,3.07,2026-12-27,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/kul-nrt
+HAN-HND,HAN,HND,VIETNAM_OUTBOUND,4630561,Vietnam Airlines,3.02,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/han-hnd
+TPE-NRT,TPE,NRT,ASIA_PACIFIC,2791823,Scoot,2.6,2026-12-28,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/tpe-nrt
+SIN-NRT,SIN,NRT,ASIA_PACIFIC,5824942,Scoot,2.4,2026-12-27,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sin-nrt
+LAX-NRT,LAX,NRT,AMERICAS,11040769,Air Canada,2.36,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/lax-nrt
+HAN-KUL,HAN,KUL,VIETNAM_OUTBOUND,2589616,Vietjet Air,2.25,2026-12-23,2026-12-13T14:18:14.225Z,https://pingsme.com/en/flights/han-kul
+FRA-SIN,FRA,SIN,CROSS_CONTINENTAL,12331105,Saudia,2.05,2026-12-13,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/fra-sin
+SGN-VII,SGN,VII,VIETNAM_DOMESTIC,1553918,Vietjet Air,1.98,2026-12-19,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/sgn-vii
+CDG-NRT,CDG,NRT,CROSS_CONTINENTAL,14403894,Vietnam Airlines,1,2026-12-09,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/cdg-nrt
+PQC-SGN,PQC,SGN,VIETNAM_DOMESTIC,678883,Vietjet Air,0.74,2026-12-12,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/pqc-sgn
+SYD-LHR,SYD,LHR,CROSS_CONTINENTAL,22140629,Etihad Airways,0.73,2026-12-25,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/syd-lhr
+BKK-ICN,BKK,ICN,ASIA_PACIFIC,4394334,VZ,0.66,2026-12-11,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/bkk-icn
+NRT-CDG,NRT,CDG,CROSS_CONTINENTAL,12627145,T'way Air,0.62,2026-12-10,2026-12-09T04:43:01.827+00:00,https://pingsme.com/en/flights/nrt-cdg
